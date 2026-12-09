@@ -1,0 +1,417 @@
+@prefix odf: <https://hiltonroscoe.com/ns/gufo/odf13#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Citation-record module. Imports the citation vocabulary.
+# A reasoned spine does not import this vocabulary.
+# This module does not owl:imports a cited ontology.
+# No classes of a cited document are declared in the ODF namespace.
+
+<https://hiltonroscoe.com/ns/gufo/odf13#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ,
+                <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-OpenDocument 1.3 citation records"@en ;
+    rdfs:comment "Edition strings for the rows in docs/clause-map.md. The properties are declared here so the file is OWL 2 DL without a fetched import. The import names the shared vocabulary. The spine does not import this module."@en .
+
+cit:citedEdition a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+cit:modeledEdition a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+cit:modeledBy a owl:ObjectProperty .
+
+<https://hiltonroscoe.com/ns/gufo/odf13#> a owl:NamedIndividual ;
+    cit:modeledEdition "Open Document Format for Office Applications (OpenDocument) Version 1.3, OASIS Standard, 27 April 2021" .
+<https://hiltonroscoe.com/ns/gufo/png#> a owl:NamedIndividual ;
+    cit:modeledEdition "PNG Third Edition, 24 June 2025" .
+<https://hiltonroscoe.com/ns/gufo/uri#> a owl:NamedIndividual ;
+    cit:modeledEdition "RFC 3986, STD 66, January 2005" .
+<https://hiltonroscoe.com/ns/gufo/iri#> a owl:NamedIndividual ;
+    cit:modeledEdition "RFC 3987, January 2005" .
+<https://hiltonroscoe.com/ns/gufo/xml#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML 1.0 Fifth Edition, 26 November 2008" .
+<https://hiltonroscoe.com/ns/gufo/xmlid#> a owl:NamedIndividual ;
+    cit:modeledEdition "xml:id Version 1.0, W3C Recommendation 9 September 2005" .
+<https://hiltonroscoe.com/ns/gufo/xmlns#> a owl:NamedIndividual ;
+    cit:modeledEdition "Namespaces in XML 1.0 Third Edition, 8 December 2009" .
+<https://hiltonroscoe.com/ns/gufo/xmlenc#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML Encryption Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013" .
+<https://hiltonroscoe.com/ns/gufo/xsddt#> a owl:NamedIndividual ;
+    cit:modeledEdition "W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, W3C Recommendation 5 April 2012" .
+<https://hiltonroscoe.com/ns/gufo/xmldsig#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML Signature Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013" .
+<https://hiltonroscoe.com/ns/gufo/css#> a owl:NamedIndividual ;
+    cit:modeledEdition "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1), W3C Recommendation 07 June 2011, edited in place 12 April 2016 and 07 December 2021" .
+<https://hiltonroscoe.com/ns/gufo/html#> a owl:NamedIndividual ;
+    cit:modeledEdition "HTML5, W3C Recommendation, 28 October 2014" .
+<https://hiltonroscoe.com/ns/gufo/mathml#> a owl:NamedIndividual ;
+    cit:modeledEdition "MathML Core, W3C Candidate Recommendation Snapshot, 24 June 2025" .
+<https://hiltonroscoe.com/ns/gufo/bcp47#> a owl:NamedIndividual ;
+    cit:modeledEdition "RFC 5646 (September 2009) and RFC 4647 (September 2006)" .
+<https://hiltonroscoe.com/ns/gufo/smil#> a owl:NamedIndividual ;
+    cit:modeledEdition "Synchronized Multimedia Integration Language (SMIL) 3.0, W3C Recommendation, 1 December 2008" .
+<https://hiltonroscoe.com/ns/gufo/svg2#> a owl:NamedIndividual ;
+    cit:modeledEdition "Scalable Vector Graphics (SVG) 2, W3C Candidate Recommendation Snapshot, 6 October 2026" .
+<https://hiltonroscoe.com/ns/gufo/uax9#> a owl:NamedIndividual ;
+    cit:modeledEdition "UAX #9 revision 52, 2026-09-01, Unicode 18.0.0" .
+<https://hiltonroscoe.com/ns/gufo/uax18#> a owl:NamedIndividual ;
+    cit:modeledEdition "Unicode Technical Standard #18, revision 25, 2025-01-16" .
+<https://hiltonroscoe.com/ns/gufo/xforms#> a owl:NamedIndividual ;
+    cit:modeledEdition "XForms 1.1, W3C Recommendation 20 October 2009" .
+<https://hiltonroscoe.com/ns/gufo/xlink#> a owl:NamedIndividual ;
+    cit:modeledEdition "XML Linking Language (XLink) Version 1.1, W3C Recommendation 6 May 2010" .
+<https://hiltonroscoe.com/ns/gufo/xpath10#> a owl:NamedIndividual ;
+    cit:modeledEdition "XPath 1.0, W3C Recommendation 16 November 1999" .
+<https://hiltonroscoe.com/ns/gufo/xslfo#> a owl:NamedIndividual ;
+    cit:modeledEdition "Extensible Stylesheet Language (XSL) Version 1.1, W3C Recommendation 5 December 2006" .
+<https://hiltonroscoe.com/ns/gufo/xslt30#> a owl:NamedIndividual ;
+    cit:modeledEdition "XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017" .
+<https://hiltonroscoe.com/ns/gufo/charmod#> a owl:NamedIndividual ;
+    cit:modeledEdition "Character Model for the World Wide Web 1.0: Fundamentals, W3C Recommendation 15 February 2005" .
+<https://hiltonroscoe.com/ns/gufo/uax15#> a owl:NamedIndividual ;
+    cit:modeledEdition "UAX #15 revision 58, 2026-08-12, Unicode 18.0.0" .
+
+odf:refIsoIecDirectives a markup:ReferencedPublication ;
+    rdfs:label "[ISO/IEC Directives]"@en ;
+    cit:citedEdition "ISO/IEC Directives, Part 2 (Fifth Edition), 2004" ;
+    rdfs:comment "T4. Parts 1, 2, 3, 4. No ontology. Citation. The shall, should, and may words of this standard are that annex. Not an import."@en .
+
+odf:refOwl a markup:ReferencedPublication ;
+    rdfs:label "[OWL]"@en ;
+    cit:citedEdition "OWL Web Ontology Language Overview, 10 February 2004" ;
+    rdfs:comment "T4. Parts 2, 3. No repository models that recommendation. gufo-rdf11-owl2 is not a repository. Not an import. No OWL class is declared here."@en .
+
+odf:refPng a markup:ReferencedPublication ;
+    rdfs:label "[PNG]"@en ;
+    cit:citedEdition "Portable Network Graphics (PNG) Specification (Second Edition), 10 November 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/png#> ;
+    rdfs:comment "T2. Parts 2, 3. Citation. Not an import. Not a subclass. An image aligns with the PNG class when that class is added."@en .
+
+odf:refRdfConcepts a markup:ReferencedPublication ;
+    rdfs:label "[RDF-CONCEPTS]"@en ;
+    cit:citedEdition "RDF Concepts and Abstract Syntax, 10 February 2004" ;
+    rdfs:comment "T4. Parts 2, 3. No repository models that recommendation. Not an import. No RDF class is declared here."@en .
+
+odf:refRdfXml a markup:ReferencedPublication ;
+    rdfs:label "[RDF-XML]"@en ;
+    cit:citedEdition "RDF/XML Syntax Specification (Revised), 10 February 2004" ;
+    rdfs:comment "T4. Parts 2. No repository models that recommendation. Not an import. No RDF/XML class is declared here."@en .
+
+odf:refRfc2898 a markup:ReferencedPublication ;
+    rdfs:label "[RFC2898]"@en ;
+    cit:citedEdition "PKCS #5, Password-Based Cryptography Specification Version 2.0, RFC 2898, 2000" ;
+    rdfs:comment "T4. Parts 2. No ontology. Citation. Not an import."@en .
+
+odf:refRfc3174 a markup:ReferencedPublication ;
+    rdfs:label "[RFC3174]"@en ;
+    cit:citedEdition "US Secure Hash Algorithm 1 (SHA-1), RFC 3174, 2001" ;
+    rdfs:comment "T4. Parts 2. No ontology. Citation. Not an import."@en .
+
+odf:refRfc3986 a markup:ReferencedPublication ;
+    rdfs:label "[RFC3986]"@en ;
+    cit:citedEdition "Uniform Resource Identifier (URI): Generic Syntax, RFC 3986, January 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/uri#> ;
+    rdfs:comment "T5. Parts 2, 4. Editions match. An absolute URI uses uri:URI. This file declares no second URI class. A relative reference is not a URI that has a scheme. This spine does not import the URI ontology: it declares no class."@en .
+
+odf:refRfc3987 a markup:ReferencedPublication ;
+    rdfs:label "[RFC3987]"@en ;
+    cit:citedEdition "Internationalized Resource Identifiers (IRIs), RFC 3987, January 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/iri#> ;
+    rdfs:comment "T5. Parts 2, 3, 4. Editions match. An absolute IRI uses iri:IRI. The IRI grammar has a scheme, so a relative reference is not that class. This spine does not import the IRI ontology: it declares no class. No second IRI class."@en .
+
+odf:refRfc4880 a markup:ReferencedPublication ;
+    rdfs:label "[RFC4880]"@en ;
+    cit:citedEdition "OpenPGP Message Format, RFC 4880, November 2007" ;
+    rdfs:comment "T4. Parts 2. No ontology. Citation. Not an import."@en .
+
+odf:refRfc6838 a markup:ReferencedPublication ;
+    rdfs:label "[RFC6838]"@en ;
+    cit:citedEdition "Media Type Specifications and Registration Procedures, RFC 6838, January 2013" ;
+    rdfs:comment "T4. Parts 2, 3. No ontology of RFC 6838. gufo-rfc7303-xmlmedia models RFC 7303, a different document. Not an import."@en .
+
+odf:refRng a markup:ReferencedPublication ;
+    rdfs:label "[RNG]"@en ;
+    cit:citedEdition "ISO/IEC 19757-2:2003, RELAX NG" ;
+    rdfs:comment "T4. Parts 2, 3. No repository. The family leaves iso-19757-dsdl off the board. Not an import. No RELAX NG class is declared here."@en .
+
+odf:refXades a markup:ReferencedPublication ;
+    rdfs:label "[XAdES]"@en ;
+    cit:citedEdition "XML Advanced Electronic Signatures (XAdES), ETSI TS 101 903 v1.4.2, December 2010" ;
+    rdfs:comment "T4. Parts 2. No ontology. Citation. Not an import."@en .
+
+odf:refXml10 a markup:ReferencedPublication ;
+    rdfs:label "[XML1.0]"@en ;
+    cit:citedEdition "Extensible Markup Language (XML) 1.0 (Fourth Edition), 16 August 2006" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> ;
+    rdfs:comment "T2. Parts 2, 3, 4. The dated URL is the Fourth Edition. Part 2's prose year says 2004. T2. Not an import. An ODF element is not a subclass of xml1:Element. alignsWith is written when that class is added."@en .
+
+odf:refXmlId a markup:ReferencedPublication ;
+    rdfs:label "[XML-ID]"@en ;
+    cit:citedEdition "xml:id Version 1.0, W3C Recommendation 9 September 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlid#> ;
+    rdfs:comment "T5. Parts 2, 3. The dated URL is that recommendation. Editions match. An xml:id attribute uses xmlid:XmlIdAttribute. This file does not declare that class. This spine does not import the xml:id ontology: it declares no class."@en .
+
+odf:refXmlNames a markup:ReferencedPublication ;
+    rdfs:label "[xml-names]"@en ;
+    cit:citedEdition "Namespaces in XML 1.0 (Second Edition), 16 August 2006" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns#> ;
+    rdfs:comment "T2. Parts 2, 3. Citation. Not an import. Not a subclass of an expanded name. alignsWith is written when that class is added."@en .
+
+odf:refXmlEnc a markup:ReferencedPublication ;
+    rdfs:label "[xmlenc-core]"@en ;
+    cit:citedEdition "XML Encryption Syntax and Processing, 10 December 2002" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlenc#> ;
+    rdfs:comment "T2. Parts 2, 3. Citation. Not an import. Not a subclass. alignsWith is written when that class is added."@en .
+
+odf:refXmlSchema2 a markup:ReferencedPublication ;
+    rdfs:label "[xmlschema-2]"@en ;
+    cit:citedEdition "XML Schema Part 2: Datatypes Second Edition, 28 October 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xsddt#> ;
+    rdfs:comment "T2. Parts 2, 3. Citation. Not an import. Schema datatypes are not declared in this namespace."@en .
+
+odf:refXmlDsig a markup:ReferencedPublication ;
+    rdfs:label "[xmldsig-core]"@en ;
+    cit:citedEdition "XML Signature Syntax and Processing (Second Edition), 10 June 2008" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmldsig#> ;
+    rdfs:comment "T2. Parts 2. Citation of the Second Edition. Not an import. Not a subclass."@en .
+
+odf:refXmlDsig11 a markup:ReferencedPublication ;
+    rdfs:label "[xmldsig-core1]"@en ;
+    cit:citedEdition "XML Signature Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmldsig#> ;
+    rdfs:comment "T5. Parts 2. Editions match. A ds:Signature uses that ontology's signature class. The ODF signature-file wrapper is not that class. This file does not declare a second signature class. This spine does not import the signature ontology: it declares no class."@en .
+
+odf:refZip a markup:ReferencedPublication ;
+    rdfs:label "[ZIP]"@en ;
+    cit:citedEdition "Zip APPNOTE Version 6.2.0, PKWARE, 2004" ;
+    rdfs:comment "T4. Parts 2. No ontology. Citation. Not an import."@en .
+
+odf:refCss2 a markup:ReferencedPublication ;
+    rdfs:label "[CSS2]"@en ;
+    cit:citedEdition "Cascading Style Sheets, level 2, 12 May 1998" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/css#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass."@en .
+
+odf:refCss3Text a markup:ReferencedPublication ;
+    rdfs:label "[CSS3Text]"@en ;
+    cit:citedEdition "CSS3 Text Module, Candidate Recommendation 14 May 2003" ;
+    rdfs:comment "T4. Parts 3. gufo-css-core does not model that candidate recommendation. Not an import. No CSS text class is declared here."@en .
+
+odf:refDaisy a markup:ReferencedPublication ;
+    rdfs:label "[DAISY]"@en ;
+    cit:citedEdition "ANSI/NISO Z39.86-2005 (R2012), Specifications for the Digital Talking Book" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refDcmi a markup:ReferencedPublication ;
+    rdfs:label "[DCMI]"@en ;
+    cit:citedEdition "Dublin Core Metadata Element Set, Version 1.1, 14 January 2008" ;
+    rdfs:comment "T4. Parts 3. No ontology. The bibliography's prose year and the dated URL differ; the URL is 14 January 2008. Citation. Not an import."@en .
+
+odf:refDomEvents2 a markup:ReferencedPublication ;
+    rdfs:label "[DOMEvents2]"@en ;
+    cit:citedEdition "Document Object Model (DOM) Level 2 Events Specification, 13 November 2000" ;
+    rdfs:comment "T4. Parts 3. gufo-dom models the DOM Standard review draft of 15 June 2020, a different document. Not an import. No DOM class is declared here."@en .
+
+odf:refGrddl a markup:ReferencedPublication ;
+    rdfs:label "[GRDDL]"@en ;
+    cit:citedEdition "Gleaning Resource Descriptions from Dialects of Languages (GRDDL), 11 September 2007" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refHtml4 a markup:ReferencedPublication ;
+    rdfs:label "[HTML4]"@en ;
+    cit:citedEdition "HTML 4.01 Specification, 24 December 1999" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/html#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass of an HTML element."@en .
+
+odf:refIso6391 a markup:ReferencedPublication ;
+    rdfs:label "[ISO639-1]"@en ;
+    cit:citedEdition "ISO 639-1:2002, alpha-2 language codes" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refIso6392 a markup:ReferencedPublication ;
+    rdfs:label "[ISO639-2]"@en ;
+    cit:citedEdition "ISO 639-2:1998, alpha-3 language codes" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refIso6393 a markup:ReferencedPublication ;
+    rdfs:label "[ISO639-3]"@en ;
+    cit:citedEdition "ISO 639-3:2007, alpha-3 language codes" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refIso31661 a markup:ReferencedPublication ;
+    rdfs:label "[ISO3166-1]"@en ;
+    cit:citedEdition "ISO 3166-1:2006/Cor 1:2007, country codes" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refIso31662 a markup:ReferencedPublication ;
+    rdfs:label "[ISO3166-2]"@en ;
+    cit:citedEdition "ISO 3166-2:2007, country subdivision codes" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refIso31663 a markup:ReferencedPublication ;
+    rdfs:label "[ISO3166-3]"@en ;
+    cit:citedEdition "ISO 3166-3:1999, formerly used country names" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refIso8601 a markup:ReferencedPublication ;
+    rdfs:label "[ISO8601]"@en ;
+    cit:citedEdition "ISO 8601:2004, representation of dates and times" ;
+    rdfs:comment "T4. Parts 3, 4. No local text and no repository. Citation. Not an import. Date value-spaces that need the tables stay recorded later, and the rationale names this owner."@en .
+
+odf:refIso15924 a markup:ReferencedPublication ;
+    rdfs:label "[ISO15924]"@en ;
+    cit:citedEdition "ISO 15924:2004, codes for the representation of names of scripts" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refJisX0301 a markup:ReferencedPublication ;
+    rdfs:label "[JIS X 0301]"@en ;
+    cit:citedEdition "JIS X 0301:2002, representation of dates and times" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refMathMl a markup:ReferencedPublication ;
+    rdfs:label "[MathML]"@en ;
+    cit:citedEdition "Mathematical Markup Language (MathML) Version 2.0 (Second Edition), 21 October 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/mathml#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass. alignsWith is written when that class is added."@en .
+
+odf:refMimeTypes a markup:ReferencedPublication ;
+    rdfs:label "[MIMETYPES]"@en ;
+    cit:citedEdition "MIME Media Types, IANA registry, undated" ;
+    rdfs:comment "T4. Parts 3. No ontology of that registry. An undated registry is not a modeled edition. Not an import."@en .
+
+odf:refOdf10 a markup:ReferencedPublication ;
+    rdfs:label "[ODF10]"@en ;
+    cit:citedEdition "OpenDocument v1.0, OASIS Standard, May 2005" ;
+    rdfs:comment "T4. Parts 3. An earlier edition of this standard. No other ontology. Not markup:amends. Not an import."@en .
+
+odf:refOdf11 a markup:ReferencedPublication ;
+    rdfs:label "[ODF11]"@en ;
+    cit:citedEdition "OpenDocument v1.1, OASIS Standard, February 2007" ;
+    rdfs:comment "T4. Parts 3. An earlier edition of this standard. No other ontology. Not markup:amends. Not an import."@en .
+
+odf:refOle a markup:ReferencedPublication ;
+    rdfs:label "[OLE]"@en ;
+    cit:citedEdition "Inside OLE, Microsoft Press, 1995" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refRdfa a markup:ReferencedPublication ;
+    rdfs:label "[RDFa]"@en ;
+    cit:citedEdition "RDFa in XHTML: Syntax and Processing, 14 October 2008" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refRfc2045 a markup:ReferencedPublication ;
+    rdfs:label "[RFC2045]"@en ;
+    cit:citedEdition "MIME Part One, RFC 2045, November 1996" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refRfc2616 a markup:ReferencedPublication ;
+    rdfs:label "[RFC2616]"@en ;
+    cit:citedEdition "Hypertext Transfer Protocol -- HTTP/1.1, RFC 2616, June 1999" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refRfc3066 a markup:ReferencedPublication ;
+    rdfs:label "[RFC3066]"@en ;
+    cit:citedEdition "Tags for the Identification of Languages, RFC 3066, January 2001" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/bcp47#> ;
+    rdfs:comment "T2. Parts 3. An earlier language-tag edition. The BCP 47 ontology cites it and does not import it. This spine does not import it."@en .
+
+odf:refRfc4514 a markup:ReferencedPublication ;
+    rdfs:label "[RFC4514]"@en ;
+    cit:citedEdition "LDAP: String Representation of Distinguished Names, RFC 4514, June 2006" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refRfc5646 a markup:ReferencedPublication ;
+    rdfs:label "[RFC5646]"@en ;
+    cit:citedEdition "Tags for Identifying Languages, RFC 5646, September 2009" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/bcp47#> ;
+    rdfs:comment "T2. Parts 3. The modeled edition is the pair, not RFC 5646 alone. Citation. Not an import. No second language-tag class."@en .
+
+odf:refSmil20 a markup:ReferencedPublication ;
+    rdfs:label "[SMIL20]"@en ;
+    cit:citedEdition "Synchronized Multimedia Integration Language (SMIL) 2.0 Second Edition, 7 January 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/smil#> ;
+    rdfs:comment "T2. Parts 3. The dated URL is the Second Edition of 7 January 2005. The prose year says 2001. Citation. Not an import. Not a subclass."@en .
+
+odf:refSql a markup:ReferencedPublication ;
+    rdfs:label "[SQL]"@en ;
+    cit:citedEdition "ISO/IEC 9075-1:2008, SQL, the bibliography names Part 2 Foundation" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refSvg a markup:ReferencedPublication ;
+    rdfs:label "[SVG]"@en ;
+    cit:citedEdition "Scalable Vector Graphics (SVG) 1.1, 14 January 2003" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/svg2#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass. alignsWith is written when that class is added."@en .
+
+odf:refUax9 a markup:ReferencedPublication ;
+    rdfs:label "[UAX9]"@en ;
+    cit:citedEdition "Unicode Standard Annex #9, The Bidirectional Algorithm, revision tr9-15, 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/uax9#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass."@en .
+
+odf:refUnicode a markup:ReferencedPublication ;
+    rdfs:label "[UNICODE]"@en ;
+    cit:citedEdition "The Unicode Standard, Version 5.2.0, 2009" ;
+    rdfs:comment "T4. Parts 3, 4. No ontology models Unicode 5.2.0. The UAX ontologies cite Unicode 18.0.0. Not an import. No character-code chart is declared here."@en .
+
+odf:refUtr18 a markup:ReferencedPublication ;
+    rdfs:label "[UTR18]"@en ;
+    cit:citedEdition "Unicode Regular Expressions, Unicode Technical Report #18, revision tr18-13, 2008" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/uax18#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass."@en .
+
+odf:refUtr20 a markup:ReferencedPublication ;
+    rdfs:label "[UTR20]"@en ;
+    cit:citedEdition "Unicode in XML and other Markup Languages, Unicode Technical Report #20, revision tr20-7, 2003" ;
+    rdfs:comment "T4. Parts 3. No ontology. Citation. Not an import."@en .
+
+odf:refXForms a markup:ReferencedPublication ;
+    rdfs:label "[XForms]"@en ;
+    cit:citedEdition "XForms 1.0 (Third Edition), 29 October 2007" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xforms#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass."@en .
+
+odf:refXLink a markup:ReferencedPublication ;
+    rdfs:label "[XLink]"@en ;
+    cit:citedEdition "XML Linking Language (XLink) Version 1.0, 27 June 2001" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xlink#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass. alignsWith is written when that class is added."@en .
+
+odf:refXPath a markup:ReferencedPublication ;
+    rdfs:label "[XPath]"@en ;
+    cit:citedEdition "XML Path Language (XPath) Version 1.0, W3C Recommendation 16 November 1999" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xpath10#> ;
+    rdfs:comment "T5. Parts 3. Editions match. A part 3 XPath expression uses that ontology's expression class. OpenFormula is not an XPath expression and is not a subclass of it. This spine does not import the XPath ontology: it declares no class."@en .
+
+odf:refXsl a markup:ReferencedPublication ;
+    rdfs:label "[XSL]"@en ;
+    cit:citedEdition "Extensible Stylesheet Language (XSL), 15 October 2001" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xslfo#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. Not a subclass."@en .
+
+odf:refXslt a markup:ReferencedPublication ;
+    rdfs:label "[XSLT]"@en ;
+    cit:citedEdition "XSL Transformations (XSLT) Version 1.0, 16 November 1999" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xslt30#> ;
+    rdfs:comment "T2. Parts 3. Citation. Not an import. A template is not a subclass of the element that spells it, and it is not a subclass of an XSLT 3.0 template."@en .
+
+odf:refCharModel a markup:ReferencedPublication ;
+    rdfs:label "[CharModel]"@en ;
+    cit:citedEdition "Character Model for the World Wide Web 1.0: Fundamentals, W3C Recommendation 15 February 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/charmod#> ;
+    rdfs:comment "T4. Parts 4. Editions match. Naming the recommendation is not a construct of the same idea. No Charmod class is declared here. Not an import."@en .
+
+odf:refIso4217 a markup:ReferencedPublication ;
+    rdfs:label "[ISO4217]"@en ;
+    cit:citedEdition "ISO 4217:2008, codes for the representation of currencies and funds" ;
+    rdfs:comment "T4. Parts 4. No ontology. Citation. Not an import."@en .
+
+odf:refUtr15 a markup:ReferencedPublication ;
+    rdfs:label "[UTR15]"@en ;
+    cit:citedEdition "Unicode Normalization Forms, Unicode Technical Report #15, revision tr15-25, 2005" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/uax15#> ;
+    rdfs:comment "T2. Parts 4. Citation. Not an import. Not a subclass."@en .
