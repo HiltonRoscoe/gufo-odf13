@@ -116,7 +116,7 @@ OpenFormula is the formula language of part 4. It is not an XPath 1.0 expression
 | P3 | schema, not started | Part 3. An element is a functional complex and is not a subclass of `xml1:Element`. An attribute is an intrinsic mode. |
 | P4 | formula, not started | Part 4. The formula language is an abstract individual. Evaluation is an event. The language is not that event. |
 
-A before/after sentence is not a new class. It is read with `skills/eventb-spec-reading/SKILL.md` when a phase encodes it. This change has no Camille source.
+A before/after sentence is not a new class. It is read with `skills/eventb-spec-reading/SKILL.md`. The reading is in `README.md`. No clause has a closure document, and this repository has no Camille source.
 
 ## Leaf rules
 
