@@ -1,0 +1,101 @@
+@prefix odf: <https://hiltonroscoe.com/ns/gufo/odf13#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/odf13#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-OpenDocument 1.3 spine"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Phase 1 spine of Open Document Format for Office Applications (OpenDocument) Version 1.3, OASIS Standard, 27 April 2021.
+        The pinned copies are the four HTML files under references/. The schema directory is not copied.
+        gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared.
+        Publication, formal language, constraint, violation, amends, and alignsWith stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        An OASIS Standard is an individual of markup:NormativePublication. It is not a second publication kind.
+        T1 does not match. Grove, XDM, the function library, and serialization are not incorporated and are not imported.
+        Reference rows, before any axiom. The same rows are in docs/clause-map.md. Individuals are in ontology/references.ttl, which imports https://hiltonroscoe.com/ns/gufo/citation#. This spine does not.
+        A T5 import is written with the first axiom that uses the owner's class. This file has no such axiom, so it does not import those IRIs and does not declare those classes.
+        A T2 alignment triple is written when the class exists. This file states no markup:alignsWith and does not declare alignsWith.
+        OpenFormula is not an XPath expression.
+        [ISO/IEC Directives] parts 1, 2, 3, 4. Cited ISO/IEC Directives, Part 2 (Fifth Edition), 2004. T4. No ontology. Citation. The shall, should, and may words of this standard are that annex. Not an import.
+        [OWL] parts 2, 3. Cited OWL Web Ontology Language Overview, 10 February 2004. T4. No repository models that recommendation. gufo-rdf11-owl2 is not a repository. Not an import. No OWL class is declared here.
+        [PNG] parts 2, 3. Cited Portable Network Graphics (PNG) Specification (Second Edition), 10 November 2003. T2. Modeled by https://hiltonroscoe.com/ns/gufo/png# as PNG Third Edition, 24 June 2025. Citation. Not an import. Not a subclass. An image aligns with the PNG class when that class is added.
+        [RDF-CONCEPTS] parts 2, 3. Cited RDF Concepts and Abstract Syntax, 10 February 2004. T4. No repository models that recommendation. Not an import. No RDF class is declared here.
+        [RDF-XML] parts 2. Cited RDF/XML Syntax Specification (Revised), 10 February 2004. T4. No repository models that recommendation. Not an import. No RDF/XML class is declared here.
+        [RFC2898] parts 2. Cited PKCS #5, Password-Based Cryptography Specification Version 2.0, RFC 2898, 2000. T4. No ontology. Citation. Not an import.
+        [RFC3174] parts 2. Cited US Secure Hash Algorithm 1 (SHA-1), RFC 3174, 2001. T4. No ontology. Citation. Not an import.
+        [RFC3986] parts 2, 4. Cited Uniform Resource Identifier (URI): Generic Syntax, RFC 3986, January 2005. T5. Modeled by https://hiltonroscoe.com/ns/gufo/uri# as RFC 3986, STD 66, January 2005. Editions match. An absolute URI uses uri:URI. This file declares no second URI class. A relative reference is not a URI that has a scheme. This spine does not import the URI ontology: it declares no class.
+        [RFC3987] parts 2, 3, 4. Cited Internationalized Resource Identifiers (IRIs), RFC 3987, January 2005. T5. Modeled by https://hiltonroscoe.com/ns/gufo/iri# as RFC 3987, January 2005. Editions match. An absolute IRI uses iri:IRI. The IRI grammar has a scheme, so a relative reference is not that class. This spine does not import the IRI ontology: it declares no class. No second IRI class.
+        [RFC4880] parts 2. Cited OpenPGP Message Format, RFC 4880, November 2007. T4. No ontology. Citation. Not an import.
+        [RFC6838] parts 2, 3. Cited Media Type Specifications and Registration Procedures, RFC 6838, January 2013. T4. No ontology of RFC 6838. gufo-rfc7303-xmlmedia models RFC 7303, a different document. Not an import.
+        [RNG] parts 2, 3. Cited ISO/IEC 19757-2:2003, RELAX NG. T4. No repository. The family leaves iso-19757-dsdl off the board. Not an import. No RELAX NG class is declared here.
+        [XAdES] parts 2. Cited XML Advanced Electronic Signatures (XAdES), ETSI TS 101 903 v1.4.2, December 2010. T4. No ontology. Citation. Not an import.
+        [XML1.0] parts 2, 3, 4. Cited Extensible Markup Language (XML) 1.0 (Fourth Edition), 16 August 2006. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xml# as XML 1.0 Fifth Edition, 26 November 2008. The dated URL is the Fourth Edition. Part 2's prose year says 2004. T2. Not an import. An ODF element is not a subclass of xml1:Element. alignsWith is written when that class is added.
+        [XML-ID] parts 2, 3. Cited xml:id Version 1.0, W3C Recommendation 9 September 2005. T5. Modeled by https://hiltonroscoe.com/ns/gufo/xmlid# as xml:id Version 1.0, W3C Recommendation 9 September 2005. The dated URL is that recommendation. Editions match. An xml:id attribute uses xmlid:XmlIdAttribute. This file does not declare that class. This spine does not import the xml:id ontology: it declares no class.
+        [xml-names] parts 2, 3. Cited Namespaces in XML 1.0 (Second Edition), 16 August 2006. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xmlns# as Namespaces in XML 1.0 Third Edition, 8 December 2009. Citation. Not an import. Not a subclass of an expanded name. alignsWith is written when that class is added.
+        [xmlenc-core] parts 2, 3. Cited XML Encryption Syntax and Processing, 10 December 2002. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xmlenc# as XML Encryption Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013. Citation. Not an import. Not a subclass. alignsWith is written when that class is added.
+        [xmlschema-2] parts 2, 3. Cited XML Schema Part 2: Datatypes Second Edition, 28 October 2004. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xsddt# as W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, W3C Recommendation 5 April 2012. Citation. Not an import. Schema datatypes are not declared in this namespace.
+        [xmldsig-core] parts 2. Cited XML Signature Syntax and Processing (Second Edition), 10 June 2008. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xmldsig# as XML Signature Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013. Citation of the Second Edition. Not an import. Not a subclass.
+        [xmldsig-core1] parts 2. Cited XML Signature Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013. T5. Modeled by https://hiltonroscoe.com/ns/gufo/xmldsig# as XML Signature Syntax and Processing Version 1.1, W3C Recommendation 11 April 2013. Editions match. A ds:Signature uses that ontology's signature class. The ODF signature-file wrapper is not that class. This file does not declare a second signature class. This spine does not import the signature ontology: it declares no class.
+        [ZIP] parts 2. Cited Zip APPNOTE Version 6.2.0, PKWARE, 2004. T4. No ontology. Citation. Not an import.
+        [CSS2] parts 3. Cited Cascading Style Sheets, level 2, 12 May 1998. T2. Modeled by https://hiltonroscoe.com/ns/gufo/css# as Cascading Style Sheets Level 2 Revision 1 (CSS 2.1), W3C Recommendation 07 June 2011, edited in place 12 April 2016 and 07 December 2021. Citation. Not an import. Not a subclass.
+        [CSS3Text] parts 3. Cited CSS3 Text Module, Candidate Recommendation 14 May 2003. T4. gufo-css-core does not model that candidate recommendation. Not an import. No CSS text class is declared here.
+        [DAISY] parts 3. Cited ANSI/NISO Z39.86-2005 (R2012), Specifications for the Digital Talking Book. T4. No ontology. Citation. Not an import.
+        [DCMI] parts 3. Cited Dublin Core Metadata Element Set, Version 1.1, 14 January 2008. T4. No ontology. The bibliography's prose year and the dated URL differ; the URL is 14 January 2008. Citation. Not an import.
+        [DOMEvents2] parts 3. Cited Document Object Model (DOM) Level 2 Events Specification, 13 November 2000. T4. gufo-dom models the DOM Standard review draft of 15 June 2020, a different document. Not an import. No DOM class is declared here.
+        [GRDDL] parts 3. Cited Gleaning Resource Descriptions from Dialects of Languages (GRDDL), 11 September 2007. T4. No ontology. Citation. Not an import.
+        [HTML4] parts 3. Cited HTML 4.01 Specification, 24 December 1999. T2. Modeled by https://hiltonroscoe.com/ns/gufo/html# as HTML5, W3C Recommendation, 28 October 2014. Citation. Not an import. Not a subclass of an HTML element.
+        [ISO639-1] parts 3. Cited ISO 639-1:2002, alpha-2 language codes. T4. No ontology. Citation. Not an import.
+        [ISO639-2] parts 3. Cited ISO 639-2:1998, alpha-3 language codes. T4. No ontology. Citation. Not an import.
+        [ISO639-3] parts 3. Cited ISO 639-3:2007, alpha-3 language codes. T4. No ontology. Citation. Not an import.
+        [ISO3166-1] parts 3. Cited ISO 3166-1:2006/Cor 1:2007, country codes. T4. No ontology. Citation. Not an import.
+        [ISO3166-2] parts 3. Cited ISO 3166-2:2007, country subdivision codes. T4. No ontology. Citation. Not an import.
+        [ISO3166-3] parts 3. Cited ISO 3166-3:1999, formerly used country names. T4. No ontology. Citation. Not an import.
+        [ISO8601] parts 3, 4. Cited ISO 8601:2004, representation of dates and times. T4. No local text and no repository. Citation. Not an import. Date value-spaces that need the tables stay recorded later, and the rationale names this owner.
+        [ISO15924] parts 3. Cited ISO 15924:2004, codes for the representation of names of scripts. T4. No ontology. Citation. Not an import.
+        [JIS X 0301] parts 3. Cited JIS X 0301:2002, representation of dates and times. T4. No ontology. Citation. Not an import.
+        [MathML] parts 3. Cited Mathematical Markup Language (MathML) Version 2.0 (Second Edition), 21 October 2003. T2. Modeled by https://hiltonroscoe.com/ns/gufo/mathml# as MathML Core, W3C Candidate Recommendation Snapshot, 24 June 2025. Citation. Not an import. Not a subclass. alignsWith is written when that class is added.
+        [MIMETYPES] parts 3. Cited MIME Media Types, IANA registry, undated. T4. No ontology of that registry. An undated registry is not a modeled edition. Not an import.
+        [ODF10] parts 3. Cited OpenDocument v1.0, OASIS Standard, May 2005. T4. An earlier edition of this standard. No other ontology. Not markup:amends. Not an import.
+        [ODF11] parts 3. Cited OpenDocument v1.1, OASIS Standard, February 2007. T4. An earlier edition of this standard. No other ontology. Not markup:amends. Not an import.
+        [OLE] parts 3. Cited Inside OLE, Microsoft Press, 1995. T4. No ontology. Citation. Not an import.
+        [RDFa] parts 3. Cited RDFa in XHTML: Syntax and Processing, 14 October 2008. T4. No ontology. Citation. Not an import.
+        [RFC2045] parts 3. Cited MIME Part One, RFC 2045, November 1996. T4. No ontology. Citation. Not an import.
+        [RFC2616] parts 3. Cited Hypertext Transfer Protocol -- HTTP/1.1, RFC 2616, June 1999. T4. No ontology. Citation. Not an import.
+        [RFC3066] parts 3. Cited Tags for the Identification of Languages, RFC 3066, January 2001. T2. Modeled by https://hiltonroscoe.com/ns/gufo/bcp47# as RFC 5646 (September 2009) and RFC 4647 (September 2006). An earlier language-tag edition. The BCP 47 ontology cites it and does not import it. This spine does not import it.
+        [RFC4514] parts 3. Cited LDAP: String Representation of Distinguished Names, RFC 4514, June 2006. T4. No ontology. Citation. Not an import.
+        [RFC5646] parts 3. Cited Tags for Identifying Languages, RFC 5646, September 2009. T2. Modeled by https://hiltonroscoe.com/ns/gufo/bcp47# as RFC 5646 (September 2009) and RFC 4647 (September 2006). The modeled edition is the pair, not RFC 5646 alone. Citation. Not an import. No second language-tag class.
+        [SMIL20] parts 3. Cited Synchronized Multimedia Integration Language (SMIL) 2.0 Second Edition, 7 January 2005. T2. Modeled by https://hiltonroscoe.com/ns/gufo/smil# as Synchronized Multimedia Integration Language (SMIL) 3.0, W3C Recommendation, 1 December 2008. The dated URL is the Second Edition of 7 January 2005. The prose year says 2001. Citation. Not an import. Not a subclass.
+        [SQL] parts 3. Cited ISO/IEC 9075-1:2008, SQL, the bibliography names Part 2 Foundation. T4. No ontology. Citation. Not an import.
+        [SVG] parts 3. Cited Scalable Vector Graphics (SVG) 1.1, 14 January 2003. T2. Modeled by https://hiltonroscoe.com/ns/gufo/svg2# as Scalable Vector Graphics (SVG) 2, W3C Candidate Recommendation Snapshot, 6 October 2026. Citation. Not an import. Not a subclass. alignsWith is written when that class is added.
+        [UAX9] parts 3. Cited Unicode Standard Annex #9, The Bidirectional Algorithm, revision tr9-15, 2005. T2. Modeled by https://hiltonroscoe.com/ns/gufo/uax9# as UAX #9 revision 52, 2026-09-01, Unicode 18.0.0. Citation. Not an import. Not a subclass.
+        [UNICODE] parts 3, 4. Cited The Unicode Standard, Version 5.2.0, 2009. T4. No ontology models Unicode 5.2.0. The UAX ontologies cite Unicode 18.0.0. Not an import. No character-code chart is declared here.
+        [UTR18] parts 3. Cited Unicode Regular Expressions, Unicode Technical Report #18, revision tr18-13, 2008. T2. Modeled by https://hiltonroscoe.com/ns/gufo/uax18# as Unicode Technical Standard #18, revision 25, 2025-01-16. Citation. Not an import. Not a subclass.
+        [UTR20] parts 3. Cited Unicode in XML and other Markup Languages, Unicode Technical Report #20, revision tr20-7, 2003. T4. No ontology. Citation. Not an import.
+        [XForms] parts 3. Cited XForms 1.0 (Third Edition), 29 October 2007. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xforms# as XForms 1.1, W3C Recommendation 20 October 2009. Citation. Not an import. Not a subclass.
+        [XLink] parts 3. Cited XML Linking Language (XLink) Version 1.0, 27 June 2001. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xlink# as XML Linking Language (XLink) Version 1.1, W3C Recommendation 6 May 2010. Citation. Not an import. Not a subclass. alignsWith is written when that class is added.
+        [XPath] parts 3. Cited XML Path Language (XPath) Version 1.0, W3C Recommendation 16 November 1999. T5. Modeled by https://hiltonroscoe.com/ns/gufo/xpath10# as XPath 1.0, W3C Recommendation 16 November 1999. Editions match. A part 3 XPath expression uses that ontology's expression class. OpenFormula is not an XPath expression and is not a subclass of it. This spine does not import the XPath ontology: it declares no class.
+        [XSL] parts 3. Cited Extensible Stylesheet Language (XSL), 15 October 2001. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xslfo# as Extensible Stylesheet Language (XSL) Version 1.1, W3C Recommendation 5 December 2006. Citation. Not an import. Not a subclass.
+        [XSLT] parts 3. Cited XSL Transformations (XSLT) Version 1.0, 16 November 1999. T2. Modeled by https://hiltonroscoe.com/ns/gufo/xslt30# as XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017. Citation. Not an import. A template is not a subclass of the element that spells it, and it is not a subclass of an XSLT 3.0 template.
+        [CharModel] parts 4. Cited Character Model for the World Wide Web 1.0: Fundamentals, W3C Recommendation 15 February 2005. T4. Modeled by https://hiltonroscoe.com/ns/gufo/charmod# as Character Model for the World Wide Web 1.0: Fundamentals, W3C Recommendation 15 February 2005. Editions match. Naming the recommendation is not a construct of the same idea. No Charmod class is declared here. Not an import.
+        [ISO4217] parts 4. Cited ISO 4217:2008, codes for the representation of currencies and funds. T4. No ontology. Citation. Not an import.
+        [UTR15] parts 4. Cited Unicode Normalization Forms, Unicode Technical Report #15, revision tr15-25, 2005. T2. Modeled by https://hiltonroscoe.com/ns/gufo/uax15# as UAX #15 revision 58, 2026-08-12, Unicode 18.0.0. Citation. Not an import. Not a subclass.
+        odf:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    """@en .
+
+odf:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+dcterms:license a owl:AnnotationProperty ;
+    rdfs:label "license"@en ;
+    rdfs:comment "The ontology is CC BY 4.0. The pinned edition files keep their own notices."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .
